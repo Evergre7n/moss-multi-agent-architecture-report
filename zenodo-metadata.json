@@ -1,0 +1,34 @@
+{
+  "resource_type": "Publication / Report",
+  "title": "持久化人机与多部门多智能体协同的跨学科抗熵增与防偏移架构研究",
+  "alternative_title": "An Interdisciplinary Architecture for Entropy Resistance and Drift Prevention in Persistent Human–Multi-Agent and Cross-Departmental Collaboration",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "type": "Organization",
+      "name": "MOSS Research"
+    }
+  ],
+  "contact": "hi@moss.online",
+  "description": "本文结合叙述性综述、架构建模和单站点纵向观察，研究多智能体跨部门交接中的信息损失、验证失误与监督负荷。部署案例 S 取自 MOSS Research 自有的内部生产运维环境，记录经脱敏处理。观察期跨 44 个日历日。按归档文本编码，391 份审查报告中有 113 份归为退回或停审。15 个日历日内，23,609 次实际巡检中有 88.10% 未记录模型唤醒。149 条决策记录显示，后期登记事项中常规内部事务占比较低。同期任务构成和治理措施均有变化，分期差异无法识别单项措施的因果效应。\n\nThis report combines a narrative review, architectural modeling and a longitudinal study of information loss, verification errors and oversight in multi-agent handoffs across departments. Case S uses de-identified records from the internal production operations of MOSS Research over 44 calendar days. Text-based coding classified 113 of 391 review reports as rejections or procedural stops. Over 15 calendar days, 88.10% of 23,609 checks had no recorded model wake-up. Among 149 decision entries, routine internal matters accounted for a smaller share in the later period. Concurrent changes in workload and governance preclude causal attribution to any single intervention.",
+  "keywords": [
+    "多智能体系统",
+    "人机协同",
+    "目标偏移",
+    "multi-agent systems",
+    "human–AI collaboration",
+    "goal drift",
+    "correlated errors",
+    "纵向观察",
+    "longitudinal case study"
+  ],
+  "language": "Chinese",
+  "additional_language": "English (abstract)",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "visibility": "Public",
+  "ai_disclosure": {
+    "zh": "MOSS Research 的人类负责人决定研究选题、系统运行方案和最终架构，对全文及发表决定承担全部学术责任。多模型生成式 AI 工具辅助了文献核查、书目整理、提取与校验程序编写、离线统计复算、案例编码、中英文起草与润色、图表编排和元数据整理。AI 工具不列为作者或贡献者。发表前，全部论断与数据均须经过内部独立交叉复核，由未参与初稿撰写与统计生成的成员独立重跑校验，并逐项核对论据。此程序属于团队内部质量控制，不代表外部同行评审。",
+    "en": "The human lead at MOSS Research chose the research question, made operational decisions and finalized the architecture, and takes full scholarly responsibility for the report and its publication. Multiple generative AI models assisted with checking sources, preparing references, writing extraction and validation code, recalculating statistics offline, coding cases, drafting and editing in Chinese and English, and preparing figures, tables and metadata. AI tools are not credited as authors or contributors. Before publication, team members who neither drafted the manuscript nor produced the statistics must independently rerun the checks and verify the evidence for all claims and data. This internal review does not constitute external peer review."
+  }
+}

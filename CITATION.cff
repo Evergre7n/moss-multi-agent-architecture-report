@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: 引用本技术报告时，请注明团体作者、题名和版本。Please cite the report using the preferred citation below.
+title: 持久化人机与多部门多智能体协同的跨学科抗熵增与防偏移架构研究
+authors:
+- name: MOSS Research
+  email: hi@moss.online
+contact:
+- name: MOSS Research
+  email: hi@moss.online
+version: 2.0.0
+license: CC-BY-4.0
+abstract: 本文结合叙述性综述、架构建模和单站点纵向观察，研究多智能体跨部门交接中的信息损失、验证失误与监督负荷。部署案例 S 取自 MOSS Research 自有的内部生产运维环境，记录经脱敏处理。观察期跨 44 个日历日。按归档文本编码，391 份审查报告中有 113 份归为退回或停审。15 个日历日内，23,609 次实际巡检中有 88.10% 未记录模型唤醒。149 条决策记录显示，后期登记事项中常规内部事务占比较低。同期任务构成和治理措施均有变化，分期差异无法识别单项措施的因果效应。
+keywords:
+- 多智能体系统
+- 人机协同
+- 目标偏移
+- multi-agent systems
+- human–AI collaboration
+- goal drift
+- correlated errors
+- 纵向观察
+- longitudinal case study
+preferred-citation:
+  type: report
+  title: 持久化人机与多部门多智能体协同的跨学科抗熵增与防偏移架构研究
+  authors:
+  - name: MOSS Research
+    email: hi@moss.online
+  version: 2.0.0
+  year: 2026
+  url: https://github.com/Evergre7n/moss-multi-agent-architecture-report/releases/tag/v2.0.0
+date-released: '2026-12-25'
+url: https://github.com/Evergre7n/moss-multi-agent-architecture-report/releases/tag/v2.0.0
+repository-code: https://github.com/Evergre7n/moss-multi-agent-architecture-report
