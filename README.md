@@ -2,7 +2,7 @@
 
 *An Interdisciplinary Architecture for Entropy Resistance and Drift Prevention in Persistent Human–Multi-Agent and Cross-Departmental Collaboration*
 
-**MOSS Research**　·　[hi@moss.online](mailto:hi@moss.online)　·　技术报告 2.0.0　·　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+**MOSS Research**　·　[hi@moss.online](mailto:hi@moss.online)　·　技术报告 2.0.0　·　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)　·　DOI [10.5281/zenodo.25633006](https://doi.org/10.5281/zenodo.25633006)
 
 ## 为什么要回查没有唤醒模型的巡检？
 
@@ -20,7 +20,7 @@
 - [推荐引文](CITATION.cff)给出报告的机器可读引文。[参考书目](references.bib)对应正文 72 个引文编号。[报告元数据](zenodo-metadata.json)含双语简介和单列的研究声明。
 - [许可说明](LICENSE)适用于本仓原创文字与图表。引用或改编时请署名、附许可链接并标明修改。第三方材料的权利归各自权利人。
 
-MOSS Research（2026）。《持久化人机与多部门多智能体协同的跨学科抗熵增与防偏移架构研究》。技术报告，2.0.0 版。
+MOSS Research（2026）。《持久化人机与多部门多智能体协同的跨学科抗熵增与防偏移架构研究》。技术报告，2.0.0 版。DOI：[10.5281/zenodo.25633006](https://doi.org/10.5281/zenodo.25633006)（Zenodo 永久归档：[https://zenodo.org/records/25633006](https://zenodo.org/records/25633006)）。
 
 表内计数可供复算。原始运行记录和内部提取程序不公开，读者无法据此逐条重做文本分类。
 
@@ -38,7 +38,7 @@ This report combines a narrative review, architectural modeling and a longitudin
 
 Read the [manuscript](paper.source.md) for the information-loss example in §3.1 and the joint miss model in §6.4. Table 5 documents the defaults in publicly available source code. Tables 12–14 describe review outcomes, monitoring and incident responses in Deployment Case S. Table 15 sets out the proposed tests. Aggregate counts support arithmetic checks. Private records and executable scripts are excluded.
 
-**Citation**　MOSS Research (2026). *An Interdisciplinary Architecture for Entropy Resistance and Drift Prevention in Persistent Human–Multi-Agent and Cross-Departmental Collaboration*. Technical report, version 2.0.0. See [CITATION.cff](CITATION.cff) for the original title and [references.bib](references.bib) for cited works.
+**Citation**　MOSS Research (2026). *An Interdisciplinary Architecture for Entropy Resistance and Drift Prevention in Persistent Human–Multi-Agent and Cross-Departmental Collaboration*. Technical report, version 2.0.0. DOI: [10.5281/zenodo.25633006](https://doi.org/10.5281/zenodo.25633006) ([Zenodo record](https://zenodo.org/records/25633006)). See [CITATION.cff](CITATION.cff) for the original title and [references.bib](references.bib) for cited works.
 
 The [report metadata](zenodo-metadata.json) includes the bilingual summary and a separate disclosure. The [license](LICENSE) covers original material under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the creator, link to the license and indicate changes. Third-party rights remain with their respective holders.
 

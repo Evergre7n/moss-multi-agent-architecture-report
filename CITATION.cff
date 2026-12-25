@@ -28,7 +28,9 @@ preferred-citation:
     email: hi@moss.online
   version: 2.0.0
   year: 2026
-  url: https://github.com/Evergre7n/moss-multi-agent-architecture-report/releases/tag/v2.0.0
+  doi: 10.5281/zenodo.25633006
+  url: https://zenodo.org/records/25633006
+doi: 10.5281/zenodo.25633006
 date-released: '2026-12-25'
-url: https://github.com/Evergre7n/moss-multi-agent-architecture-report/releases/tag/v2.0.0
+url: https://zenodo.org/records/25633006
 repository-code: https://github.com/Evergre7n/moss-multi-agent-architecture-report
